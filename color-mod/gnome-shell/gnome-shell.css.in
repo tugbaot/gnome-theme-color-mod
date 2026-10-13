@@ -8,9 +8,9 @@
 
  #panel .panel-button .system-status-icon {
   icon-size: 18px; /* knaimad - tray icon size */
-  padding: 6px;
+  padding: 12px;
   margin: 0;
-  spacing: 1px;
+  spacing: 4px;
   color: #3b3b3b !important; /* knaimad - tray icon color */
 }
 
@@ -70,6 +70,15 @@
     background-gradient-end: @COLOR2@;
     background-gradient-direction: horizontal;
 }
+
+  .osd-window .level {
+    margin-bottom: 4px;
+    min-width: 160px;
+    -barlevel-height: 6px;
+    -barlevel-background-color: @COLOR2@;
+    -barlevel-active-background-color: @COLOR1@;
+    -barlevel-overdrive-color: #c51329;
+    -barlevel-overdrive-separator-width: 3px; }
 
 .osd-window .level {
     height: 0.6em;
