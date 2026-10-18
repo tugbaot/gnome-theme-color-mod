@@ -7,7 +7,7 @@
  To install, just download the zip and unpack to  `~/.themes`. Then just select the gnome shell theme in the normal way (e.g. using the Tweaks app)
 
 ## To modify colors
- Simply edit the `colors.conf' file with the two colors you want, in the format:
+ Simply edit the `colors.conf` file with the two colors you want, in the format:
  ```
 COLOR1='rgba(153, 124, 171, 0.7)'
 COLOR2='rgba(111, 175, 176, 0.9)'
