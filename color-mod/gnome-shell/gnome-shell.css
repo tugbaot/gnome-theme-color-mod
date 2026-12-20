@@ -51,9 +51,9 @@
 .popup-menu-content, .candidate-popup-content {
   padding: 34px; /* the padding either side */
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
-  border-radius: 10px;
+  border-radius: 3px;
   border: none;
   color: #2f2f2f !important;
   box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.05); }
@@ -66,21 +66,21 @@
     color: #2f2f2f !important;
     spacing: 1em;
     background-gradient-start: rgba(255,245,198,0.7);
-    background-gradient-end: rgba(171,209,188,0.9);
+    background-gradient-end: rgba(188,188,188,0.7);
     background-gradient-direction: horizontal;
 }
 
 .osd-window .level {
     height: 0.6em;
-    border-radius: 0.3em;
+    border-radius: 3px;
     background-color: rgba(190,190,190,0.2);
 }
 
 /* Modal dialogues */
 .modal-dialog {
-    border-radius: 1em;
+    border-radius: 3px;
     background-gradient-start: rgba(255,245,198,0.7);
-    background-gradient-end: rgba(171,209,188,0.9);
+    background-gradient-end: rgba(188,188,188,0.7);
     background-gradient-direction: horizontal;
     border: 0px solid #868686;
     font-family: Vipnagorgialla;
@@ -97,10 +97,10 @@
     color: #2f2f2f;
     font-family: Vipnagorgialla;  /* doesn't work */
     width: 34em;
-    border-radius: 1em;
+    border-radius: 3px;
     background-color: rgba(153, 124, 171, 0.8) !important;
     background-gradient-start: rgba(255,245,198,0.7);
-    background-gradient-end: rgba(171,209,188,0.9);
+    background-gradient-end: rgba(188,188,188,0.7);
     background-gradient-direction: horizontal;  
 }
 
@@ -112,14 +112,14 @@
   background-color: transparent;
   /*
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */
   color: #373737 !important;
   font-weight: normal;
   text-align: center;
   text-shadow: none;
-  border-radius: 5px;
+  border-radius: 3px;
 }
 
 .calendar .calendar-change-month-back,
@@ -127,7 +127,7 @@
   background-color: transparent;
   /*
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */
   color: #373737 !important;
@@ -142,11 +142,11 @@
   text-align: center;
   margin: 4px;
   padding: 3px 6px;
-  border-radius: 5px;
+  border-radius: 3px;
   background-color: transparent;
   /*
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */  
   color: #373737 !important;
@@ -159,11 +159,11 @@
   height: 34px !important;
   padding: 0 !important;
   margin: 2px !important;
-  border-radius: 5px;
+  border-radius: 3px;
   background-color: transparent;
   /*
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */  
   color: #373737 !important;
@@ -184,7 +184,7 @@
   background-color: transparent;
   /*
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */
   color: #373737 !important;
@@ -200,7 +200,7 @@
 /* Quick menu toggles --------------*/
 .quick-settings {
   padding: 18px !important;
-  border-radius: 24px !important;
+  border-radius: 3px !important;
   margin-top: 6px !important;
   min-width: 600px;
 }
@@ -209,7 +209,7 @@
 .quick-toggle {
   background-color: rgba(255,245,198,0.7) !important;
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   color: #373737;
   min-width: 160px;
@@ -220,10 +220,10 @@
 }
 /* the arrow at the side of the buttons */
 .quick-toggle-has-menu .quick-toggle-menu-button {
-  background-color: rgba(171,209,188,0.9) !important;
+  background-color: rgba(188,188,188,0.7) !important;
 /*
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
 */
   color: #373737;
@@ -249,20 +249,20 @@
 
 /* hover over active buttons */
 .quick-toggle:checked:hover {
-  background-color: rgba(171,209,188,0.9) !important;
+  background-color: rgba(188,188,188,0.7) !important;
   border: none;
   color: #373737;
 }
 
 /* hover over active arrows */
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
-  background-color: rgba(171,209,188,0.9)!important;
+  background-color: rgba(188,188,188,0.7)!important;
   color: #373737;
 }
 
 /* hover over inactive buttons */
 .quick-toggle:hover {
-  background-color: rgba(171,209,188,0.9) !important;
+  background-color: rgba(188,188,188,0.7) !important;
   color: #373737;
 }
 
@@ -271,10 +271,10 @@
 .quick-settings-system-item .message .message-header .message-close-button,
 .message .message-header .quick-settings-system-item .message-close-button, .quick-settings-system-item .message-notification-group .message-collapse-button, .message-notification-group .quick-settings-system-item .message-collapse-button, .quick-settings-system-item .background-app-item .close-button, .background-app-item .quick-settings-system-item .close-button {
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   color: #373737 !important;
-  border-radius: 12px;
+  border-radius: 3px;
 }
 
 /* --- vol & brightness sliders --------- */
@@ -283,17 +283,17 @@
   color: #373737;
   -slider-height: 2px;
   -slider-background-color: rgba(51, 60, 67, 0.26);
-  -slider-border-color: rgba(171,209,188,0.9);
-  -slider-active-background-color: rgba(171,209,188,0.9);
-  -slider-active-border-color: rgba(171,209,188,0.9);
+  -slider-border-color: rgba(188,188,188,0.7);
+  -slider-active-background-color: rgba(188,188,188,0.7);
+  -slider-active-border-color: rgba(188,188,188,0.7);
   -slider-border-width: 2px;
   -slider-handle-radius: 7px;
   -slider-handle-border-width: 2px;
-  -slider-handle-border-color: rgba(171,209,188,0.9);
+  -slider-handle-border-color: rgba(188,188,188,0.7);
   -barlevel-height: 15px;
   -barlevel-background-color: rgba(51, 60, 67, 0.26);
   -barlevel-border-color: transparent;
-  -barlevel-active-background-color: rgba(171,209,188,0.9);
+  -barlevel-active-background-color: rgba(188,188,188,0.7);
   -barlevel-active-border-color: transparent;
   -barlevel-overdrive-color: #e67e80;
   -barlevel-overdrive-border-color: transparent;
@@ -305,10 +305,10 @@
 .quick-slider .message .message-header .message-close-button,
 .message .message-header .quick-slider .message-close-button, .quick-slider .message-notification-group .message-collapse-button, .message-notification-group .quick-slider .message-collapse-button, .quick-slider .background-app-item .close-button, .background-app-item .quick-slider .close-button {
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   color: #373737 !important;
-  border-radius: 12px;
+  border-radius: 3px;
   border: none;
   }
 
@@ -317,7 +317,7 @@
 .quick-slider .message .message-header .message-close-button:hover,
 .message .message-header .quick-slider .message-close-button:hover, .quick-slider .message-notification-group .message-collapse-button:hover, .message-notification-group .quick-slider .message-collapse-button:hover, .quick-slider .background-app-item .close-button:hover, .background-app-item .quick-slider .close-button:hover {
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
 }
 
@@ -325,7 +325,7 @@
 .quick-slider .message .message-header .message-close-button:active,
 .message .message-header .quick-slider .message-close-button:active, .quick-slider .message-notification-group .message-collapse-button:active, .message-notification-group .quick-slider .message-collapse-button:active, .quick-slider .background-app-item .close-button:active, .background-app-item .quick-slider .close-button:active {
   background-gradient-start: rgba(255,245,198,0.7);
-  background-gradient-end: rgba(171,209,188,0.9);
+  background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
 }
 
