@@ -14,3 +14,4 @@ sed \
 
 echo "✅ gnome-shell.css generated successfully."
 
+# echo "✅ knaimad theme applied."

@@ -8,9 +8,9 @@
 
  #panel .panel-button .system-status-icon {
   icon-size: 18px; /* knaimad - tray icon size */
-  padding: 12px;
+  padding: 6px;
   margin: 0;
-  spacing: 4px;
+  spacing: 1px;
   color: #3b3b3b !important; /* knaimad - tray icon color */
 }
 
@@ -50,7 +50,6 @@
 /* main bg color */
 .popup-menu-content, .candidate-popup-content {
   padding: 34px; /* the padding either side */
-  /* background-color: rgba(150, 157, 154, 0.8); /* slight transparency */
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
@@ -70,15 +69,6 @@
     background-gradient-end: @COLOR2@;
     background-gradient-direction: horizontal;
 }
-
-  .osd-window .level {
-    margin-bottom: 4px;
-    min-width: 160px;
-    -barlevel-height: 6px;
-    -barlevel-background-color: @COLOR2@;
-    -barlevel-active-background-color: @COLOR1@;
-    -barlevel-overdrive-color: #c51329;
-    -barlevel-overdrive-separator-width: 3px; }
 
 .osd-window .level {
     height: 0.6em;
@@ -101,23 +91,111 @@
     padding-top: 30px;
 }
 
-/* notification title */
-.message .message-header {
-    font-size: 12pt;
-    color: #2f2f2f;  
-}
-/* notification text */
+/* notifications NEED TO CHANGE TITLE FONT COLOR */
 .notification-banner {
     font-size: 12pt;
     color: #2f2f2f;
-    font-family: Vipnagorgialla;
+    font-family: Vipnagorgialla;  /* doesn't work */
     width: 34em;
     border-radius: 1em;
-    /*background-color: rgba(153, 124, 171, 0.8) !important;*/
+    background-color: rgba(153, 124, 171, 0.8) !important;
     background-gradient-start: @COLOR1@;
     background-gradient-end: @COLOR2@;
     background-gradient-direction: horizontal;  
 }
+
+/* Calendar */
+
+/* -- month and forward/back --*/
+.calendar .calendar-month-label {
+  padding: 6px 0;
+  background-color: transparent;
+  /*
+  background-gradient-start: @COLOR1@;
+  background-gradient-end: @COLOR2@;
+  background-gradient-direction: horizontal;
+  */
+  color: #373737 !important;
+  font-weight: normal;
+  text-align: center;
+  text-shadow: none;
+  border-radius: 5px;
+}
+
+.calendar .calendar-change-month-back,
+.calendar .calendar-change-month-forward {
+  background-color: transparent;
+  /*
+  background-gradient-start: @COLOR1@;
+  background-gradient-end: @COLOR2@;
+  background-gradient-direction: horizontal;
+  */
+  color: #373737 !important;
+  padding: 0 !important;
+  margin: 3px 0 !important;
+}
+
+/* days */
+
+.calendar .calendar-day-heading {
+  font-weight: bold;
+  text-align: center;
+  margin: 4px;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background-color: transparent;
+  /*
+  background-gradient-start: @COLOR1@;
+  background-gradient-end: @COLOR2@;
+  background-gradient-direction: horizontal;
+  */  
+  color: #373737 !important;
+}  
+
+.calendar .calendar-day {
+  font-size: 10pt;
+  text-align: center;
+  width: 34px !important;
+  height: 34px !important;
+  padding: 0 !important;
+  margin: 2px !important;
+  border-radius: 5px;
+  background-color: transparent;
+  /*
+  background-gradient-start: @COLOR1@;
+  background-gradient-end: @COLOR2@;
+  background-gradient-direction: horizontal;
+  */  
+  color: #373737 !important;
+  border: none;
+  font-feature-settings: "tnum";
+}
+
+.calendar .calendar-today:selected {
+  color: #373737 !important;
+  background-color: @COLOR1@;
+  font-weight: bold;
+}
+
+/* -- buttons and messages etc -- */
+.popup-menu .message, .world-clocks-button,
+.weather-button,
+.events-button {
+  background-color: transparent;
+  /*
+  background-gradient-start: @COLOR1@;
+  background-gradient-end: @COLOR2@;
+  background-gradient-direction: horizontal;
+  */
+  color: #373737 !important;
+  border-radius: 3px;
+  border: none;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+.world-clocks-header {
+  color: #373737 !important;}
 
 /* Quick menu toggles --------------*/
 .quick-settings {
@@ -143,11 +221,11 @@
 /* the arrow at the side of the buttons */
 .quick-toggle-has-menu .quick-toggle-menu-button {
   background-color: @COLOR2@ !important;
-  /*
+/*
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
-  */
+*/
   color: #373737;
   padding: 0px 12px;
   border: none;
@@ -192,12 +270,9 @@
 .quick-settings-system-item .icon-button, .quick-settings-system-item .message .message-header .message-expand-button, .message .message-header .quick-settings-system-item .message-expand-button,
 .quick-settings-system-item .message .message-header .message-close-button,
 .message .message-header .quick-settings-system-item .message-close-button, .quick-settings-system-item .message-notification-group .message-collapse-button, .message-notification-group .quick-settings-system-item .message-collapse-button, .quick-settings-system-item .background-app-item .close-button, .background-app-item .quick-settings-system-item .close-button {
-  background-color: @COLOR2@;
-  /* uncomment to make these a gradient
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
-  */
   color: #373737 !important;
   border-radius: 12px;
 }
@@ -229,12 +304,9 @@
 .quick-slider .icon-button, .quick-slider .message .message-header .message-expand-button, .message .message-header .quick-slider .message-expand-button,
 .quick-slider .message .message-header .message-close-button,
 .message .message-header .quick-slider .message-close-button, .quick-slider .message-notification-group .message-collapse-button, .message-notification-group .quick-slider .message-collapse-button, .quick-slider .background-app-item .close-button, .background-app-item .quick-slider .close-button {
-  background-color: @COLOR1@;
-  /* uncomment to make these a gradient
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
-  */
   color: #373737 !important;
   border-radius: 12px;
   border: none;
@@ -257,91 +329,8 @@
   background-gradient-direction: horizontal;
 }
 
-/* Calendar */
-
-/* -- month and forward/back --*/
-.calendar .calendar-month-label {
-  padding: 6px 0;
-  background-gradient-start: @COLOR1@;
-  background-gradient-end: @COLOR2@;
-  background-gradient-direction: horizontal;
-  color: #373737;
-  font-weight: normal;
-  text-align: center;
-  text-shadow: none;
-  border-radius: 5px;
-}
-
-.calendar .calendar-change-month-back,
-.calendar .calendar-change-month-forward {
-  background-gradient-start: @COLOR1@;
-  background-gradient-end: @COLOR2@;
-  background-gradient-direction: horizontal;
-  color: #373737;
-  padding: 0 !important;
-  margin: 3px 0 !important;
-}
-
-/* days */
-
-.calendar .calendar-day-heading {
-  font-weight: bold;
-  text-align: center;
-  margin: 4px;
-  padding: 3px 6px;
-  border-radius: 5px;
-  background-color: transparent;
-  /*
-  background-gradient-start: @COLOR1@;
-  background-gradient-end: @COLOR2@;
-  background-gradient-direction: horizontal;
-  */  
-  color: #373737;
-}  
-
-.calendar .calendar-day {
-  font-size: 10pt;
-  text-align: center;
-  width: 34px !important;
-  height: 34px !important;
-  padding: 0 !important;
-  margin: 2px !important;
-  border-radius: 5px;
-  background-color: @COLOR2@;
-  /*
-  background-gradient-start: @COLOR1@;
-  background-gradient-end: @COLOR2@;
-  background-gradient-direction: horizontal;
-  */  
-  color: #373737;
-  border: none;
-  font-feature-settings: "tnum";
-}
-
-.calendar .calendar-today:selected {
-  color: #373737 !important;
-  background-color: @COLOR1@;
-  font-weight: bold;
-}
-
-/* -- buttons and messages etc -- */
-.popup-menu .message, .world-clocks-button,
-.weather-button,
-.events-button {
-  background-gradient-start: @COLOR1@;
-  background-gradient-end: @COLOR2@;
-  background-gradient-direction: horizontal;
-  color: #373737;
-  border-radius: 3px;
-  border: none;
-  box-shadow: none;
-  text-shadow: none;
-}
-
 /* ---------- TESTING --------------*/
 
-/* NEXT: 
-- notification title
-- clear button on calendar
- */
+/* NEXT: calendar */
+
 
