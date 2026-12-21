@@ -7,13 +7,16 @@
  To install, just download the zip and unpack to  `~/.themes`. Then just select the gnome shell theme in the normal way (e.g. using the Tweaks app)
 
 ## To modify colors
- Simply edit the `colors.conf` file with the two colors you want, in the format:
+ Simply edit the `colors.conf` file with the colors you want, in the format:
  ```
+FONTCOLOR='#3b3b3b'
 COLOR1='rgba(153, 124, 171, 0.7)'
 COLOR2='rgba(111, 175, 176, 0.9)'
 ```
 
-The format is Red, Yellow, Green, Opacity. If you have an editor that recognises the code it should show you the color within the editor, else you can use Gimp, Krita or one of the many apps & websites that lets you pick colors.
+The format for the gradient colors is Red, Yellow, Green, Opacity. If you have an editor that recognises the code it should show you the color within the editor, else you can use Gimp, Krita or one of the many apps & websites that lets you pick colors.
+
+The font color is just a standard color code.
 
 ## To modify the theme
 Once you've save the `colors.conf` file just run `./buildtheme.sh` within the theme directory, this creates and saves the theme.
