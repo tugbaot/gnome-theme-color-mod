@@ -3,7 +3,7 @@
 
 /* panel - system tray */
 .panel {
-  color: #3b3b3b !important; 
+  color: @FONTCOLOR@ !important; 
 }
 
  #panel .panel-button .system-status-icon {
@@ -11,7 +11,7 @@
   padding: 6px;
   margin: 0;
   spacing: 1px;
-  color: #3b3b3b !important; /* knaimad - tray icon color */
+  color: @FONTCOLOR@ !important; /* knaimad - tray icon color */
 }
 
 /* panel - clock */
@@ -24,7 +24,7 @@
   font-family: Vipnagorgialla;
   font-size: 11pt; /* knaimad - clock font */
   font-weight: normal; /* knaimad - clock font */
-  color: #3b3b3b !important; /* knaimad - clock color */
+  color: @FONTCOLOR@ !important; /* knaimad - clock color */
 }
 
 /* panel - app icons */
@@ -33,7 +33,7 @@
   padding: 0px;
   margin: 0;
   spacing: 1px;
-  color: #3b3b3b !important; /* knaimad - tray icon color */
+  color: @FONTCOLOR@ !important; /* knaimad - tray icon color */
  }
 
 /* Popovers/Menus */
@@ -55,7 +55,7 @@
   background-gradient-direction: horizontal;
   border-radius: 3px;
   border: none;
-  color: #2f2f2f !important;
+  color: @FONTCOLOR@ !important;
   box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.05); }
 
 /* OSD */
@@ -63,7 +63,7 @@
     text-align: center;
     font-weight: normal;
     font-family: Vipnagorgialla;
-    color: #2f2f2f !important;
+    color: @FONTCOLOR@ !important;
     spacing: 1em;
     background-gradient-start: @COLOR1@;
     background-gradient-end: @COLOR2@;
@@ -84,7 +84,7 @@
     background-gradient-direction: horizontal;
     border: 0px solid #868686;
     font-family: Vipnagorgialla;
-    color: #2f2f2f !important;
+    color: @FONTCOLOR@ !important;
     padding-right: 42px;
     padding-left: 42px;
     padding-bottom: 30px;
@@ -94,7 +94,7 @@
 /* notifications */
 .notification-banner {
     font-size: 12pt;
-    color: #2f2f2f;
+    color: @FONTCOLOR@;
     font-family: Vipnagorgialla;  /* doesn't work */
     width: 34em;
     border-radius: 3px;
@@ -106,7 +106,7 @@
 
 .message-header {
     font-size: 12pt;
-    color: #2f2f2f;
+    color: @FONTCOLOR@;
     }
 
 /* Calendar */
@@ -120,7 +120,7 @@
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
   */
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   font-weight: normal;
   text-align: center;
   text-shadow: none;
@@ -135,7 +135,7 @@
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
   */
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   padding: 0 !important;
   margin: 3px 0 !important;
 }
@@ -154,7 +154,7 @@
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
   */  
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
 }  
 
 .calendar .calendar-day {
@@ -171,13 +171,13 @@
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
   */  
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   border: none;
   font-feature-settings: "tnum";
 }
 
 .calendar .calendar-today:selected {
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   background-color: @COLOR1@;
   font-weight: bold;
 }
@@ -192,7 +192,7 @@
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
   */
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   border-radius: 3px;
   border: none;
   box-shadow: none;
@@ -200,7 +200,7 @@
 }
 
 .world-clocks-header {
-  color: #373737 !important;}
+  color: @FONTCOLOR@ !important;}
 
 /* Quick menu toggles --------------*/
 .quick-settings {
@@ -216,7 +216,7 @@
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
-  color: #373737;
+  color: @FONTCOLOR@;
   min-width: 160px;
   padding: 0px 16px;
   border: none;
@@ -231,7 +231,7 @@
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
 */
-  color: #373737;
+  color: @FONTCOLOR@;
   padding: 0px 12px;
   border: none;
   margin: none;
@@ -249,26 +249,26 @@
 /* doesn't seem to do anything */
 .quick-toggle:checked:active {
   background-color: rgba(191, 184, 48, 0.974) !important;
-  color: #373737;
+  color: @FONTCOLOR@;
 }
 
 /* hover over active buttons */
 .quick-toggle:checked:hover {
   background-color: @COLOR2@ !important;
   border: none;
-  color: #373737;
+  color: @FONTCOLOR@;
 }
 
 /* hover over active arrows */
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
   background-color: @COLOR2@!important;
-  color: #373737;
+  color: @FONTCOLOR@;
 }
 
 /* hover over inactive buttons */
 .quick-toggle:hover {
   background-color: @COLOR2@ !important;
-  color: #373737;
+  color: @FONTCOLOR@;
 }
 
 /* ---top buttons-----*/
@@ -278,14 +278,14 @@
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   border-radius: 3px;
 }
 
 /* --- vol & brightness sliders --------- */
 .slider {
   height: 20px;
-  color: #373737;
+  color: @FONTCOLOR@;
   -slider-height: 2px;
   -slider-background-color: rgba(51, 60, 67, 0.26);
   -slider-border-color: @COLOR2@;
@@ -312,7 +312,7 @@
   background-gradient-start: @COLOR1@;
   background-gradient-end: @COLOR2@;
   background-gradient-direction: horizontal;
-  color: #373737 !important;
+  color: @FONTCOLOR@ !important;
   border-radius: 3px;
   border: none;
   }

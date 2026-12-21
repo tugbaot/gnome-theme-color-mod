@@ -55,7 +55,7 @@
   background-gradient-direction: horizontal;
   border-radius: 3px;
   border: none;
-  color: #2f2f2f !important;
+  color: #3b3b3b !important;
   box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.05); }
 
 /* OSD */
@@ -63,7 +63,7 @@
     text-align: center;
     font-weight: normal;
     font-family: Vipnagorgialla;
-    color: #2f2f2f !important;
+    color: #3b3b3b !important;
     spacing: 1em;
     background-gradient-start: rgba(255,245,198,0.7);
     background-gradient-end: rgba(188,188,188,0.7);
@@ -84,25 +84,30 @@
     background-gradient-direction: horizontal;
     border: 0px solid #868686;
     font-family: Vipnagorgialla;
-    color: #2f2f2f !important;
+    color: #3b3b3b !important;
     padding-right: 42px;
     padding-left: 42px;
     padding-bottom: 30px;
     padding-top: 30px;
 }
 
-/* notifications NEED TO CHANGE TITLE FONT COLOR */
+/* notifications */
 .notification-banner {
     font-size: 12pt;
-    color: #2f2f2f;
+    color: #3b3b3b;
     font-family: Vipnagorgialla;  /* doesn't work */
     width: 34em;
     border-radius: 3px;
-    background-color: rgba(153, 124, 171, 0.8) !important;
+    background-color: transparent;
     background-gradient-start: rgba(255,245,198,0.7);
     background-gradient-end: rgba(188,188,188,0.7);
     background-gradient-direction: horizontal;  
 }
+
+.message-header {
+    font-size: 12pt;
+    color: #3b3b3b;
+    }
 
 /* Calendar */
 
@@ -115,7 +120,7 @@
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */
-  color: #373737 !important;
+  color: #3b3b3b !important;
   font-weight: normal;
   text-align: center;
   text-shadow: none;
@@ -130,7 +135,7 @@
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */
-  color: #373737 !important;
+  color: #3b3b3b !important;
   padding: 0 !important;
   margin: 3px 0 !important;
 }
@@ -149,7 +154,7 @@
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */  
-  color: #373737 !important;
+  color: #3b3b3b !important;
 }  
 
 .calendar .calendar-day {
@@ -166,13 +171,13 @@
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */  
-  color: #373737 !important;
+  color: #3b3b3b !important;
   border: none;
   font-feature-settings: "tnum";
 }
 
 .calendar .calendar-today:selected {
-  color: #373737 !important;
+  color: #3b3b3b !important;
   background-color: rgba(255,245,198,0.7);
   font-weight: bold;
 }
@@ -187,7 +192,7 @@
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
   */
-  color: #373737 !important;
+  color: #3b3b3b !important;
   border-radius: 3px;
   border: none;
   box-shadow: none;
@@ -195,7 +200,7 @@
 }
 
 .world-clocks-header {
-  color: #373737 !important;}
+  color: #3b3b3b !important;}
 
 /* Quick menu toggles --------------*/
 .quick-settings {
@@ -211,7 +216,7 @@
   background-gradient-start: rgba(255,245,198,0.7);
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
-  color: #373737;
+  color: #3b3b3b;
   min-width: 160px;
   padding: 0px 16px;
   border: none;
@@ -226,7 +231,7 @@
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
 */
-  color: #373737;
+  color: #3b3b3b;
   padding: 0px 12px;
   border: none;
   margin: none;
@@ -244,26 +249,26 @@
 /* doesn't seem to do anything */
 .quick-toggle:checked:active {
   background-color: rgba(191, 184, 48, 0.974) !important;
-  color: #373737;
+  color: #3b3b3b;
 }
 
 /* hover over active buttons */
 .quick-toggle:checked:hover {
   background-color: rgba(188,188,188,0.7) !important;
   border: none;
-  color: #373737;
+  color: #3b3b3b;
 }
 
 /* hover over active arrows */
 .quick-toggle-has-menu .quick-toggle-menu-button:checked:hover {
   background-color: rgba(188,188,188,0.7)!important;
-  color: #373737;
+  color: #3b3b3b;
 }
 
 /* hover over inactive buttons */
 .quick-toggle:hover {
   background-color: rgba(188,188,188,0.7) !important;
-  color: #373737;
+  color: #3b3b3b;
 }
 
 /* ---top buttons-----*/
@@ -273,14 +278,14 @@
   background-gradient-start: rgba(255,245,198,0.7);
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
-  color: #373737 !important;
+  color: #3b3b3b !important;
   border-radius: 3px;
 }
 
 /* --- vol & brightness sliders --------- */
 .slider {
   height: 20px;
-  color: #373737;
+  color: #3b3b3b;
   -slider-height: 2px;
   -slider-background-color: rgba(51, 60, 67, 0.26);
   -slider-border-color: rgba(188,188,188,0.7);
@@ -307,7 +312,7 @@
   background-gradient-start: rgba(255,245,198,0.7);
   background-gradient-end: rgba(188,188,188,0.7);
   background-gradient-direction: horizontal;
-  color: #373737 !important;
+  color: #3b3b3b !important;
   border-radius: 3px;
   border: none;
   }
