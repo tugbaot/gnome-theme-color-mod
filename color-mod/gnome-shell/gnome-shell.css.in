@@ -91,18 +91,23 @@
     padding-top: 30px;
 }
 
-/* notifications NEED TO CHANGE TITLE FONT COLOR */
+/* notifications */
 .notification-banner {
     font-size: 12pt;
     color: #2f2f2f;
     font-family: Vipnagorgialla;  /* doesn't work */
     width: 34em;
     border-radius: 3px;
-    background-color: rgba(153, 124, 171, 0.8) !important;
+    background-color: transparent;
     background-gradient-start: @COLOR1@;
     background-gradient-end: @COLOR2@;
     background-gradient-direction: horizontal;  
 }
+
+.message-header {
+    font-size: 12pt;
+    color: #2f2f2f;
+    }
 
 /* Calendar */
 
