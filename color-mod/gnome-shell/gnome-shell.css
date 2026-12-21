@@ -176,7 +176,7 @@
   font-feature-settings: "tnum";
 }
 
-.calendar .calendar-today:selected {
+.calendar .calendar-today:selected, .message-list-clear-button {
   color: #3b3b3b !important;
   background-color: rgba(255,245,198,0.7);
   font-weight: bold;
